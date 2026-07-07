@@ -1,0 +1,226 @@
+/* ESTILOS GENERALES Y COLORES DE CALMA */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0f172a; /* Azul marino muy oscuro, relajante para la vista */
+    color: #f8fafc;
+    padding-bottom: 100px; /* Espacio para que el botón de emergencia no tape nada */
+}
+
+/* ENCABEZADO */
+.app-header {
+    background-color: #1e293b;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #334155;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.app-header h1 {
+    font-size: 1.5rem;
+    color: #38bdf8; /* Azul cielo brillante */
+}
+
+.badge-seguro {
+    display: inline-block;
+    background-color: #065f46;
+    color: #34d399;
+    font-size: 0.8rem;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.app-container {
+    padding: 15px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* TARJETAS DE LA APP */
+.app-card {
+    background-color: #1e293b;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #334155;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+}
+
+.app-card h2 {
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+    color: #f1f5f9;
+}
+
+.subtitulo {
+    font-size: 0.9rem;
+    color: #94a3b8;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+/* SECTOR DE EMOJIS (DIARIO) */
+.emojis-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1px);
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-flow: column;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.btn-emoji {
+    background-color: #334155;
+    border: 2px solid transparent;
+    color: #f1f5f9;
+    padding: 12px 5px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: all 0.2s ease;
+}
+
+.btn-emoji:active {
+    background-color: #475569;
+    border-color: #38bdf8;
+    transform: scale(0.95);
+}
+
+/* EL REFUGIO (MURO ANÓNIMO) */
+.muro-comunidad {
+    margin-top: 10px;
+}
+
+.post-anonimo {
+    background-color: #0f172a;
+    border-radius: 12px;
+    padding: 15px;
+    border-left: 4px solid #38bdf8;
+}
+
+.usuario-anonimo {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #94a3b8;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.texto-post {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #e2e8f0;
+    margin-bottom: 12px;
+}
+
+.acciones-post {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-reaccion {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    color: #cbd5e1;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.btn-reaccion:active {
+    background-color: #334155;
+    color: #38bdf8;
+}
+
+/* TARJETAS DE CONSEJOS / FRASES ROMPEHIELOS */
+.tarjeta-guia {
+    background-color: #0f172a;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #334155;
+}
+
+.tarjeta-guia h3 {
+    font-size: 0.95rem;
+    color: #38bdf8;
+    margin-bottom: 8px;
+}
+
+.frase-guia {
+    font-style: italic;
+    font-size: 0.9rem;
+    color: #cbd5e1;
+    line-height: 1.4;
+    border-left: 2px solid #475569;
+    padding-left: 10px;
+    margin-bottom: 12px;
+}
+
+/* BOTONES PRINCIPALES */
+.btn-principal {
+    width: 100%;
+    background-color: #38bdf8;
+    color: #0f172a;
+    border: none;
+    padding: 12px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.btn-principal:active {
+    background-color: #0ea5e9;
+}
+
+.btn-copiar {
+    background-color: #334155;
+    color: #f1f5f9;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    width: 100%;
+}
+
+/* BOTÓN DE EMERGENCIA FLOTANTE */
+.zona-emergencia {
+    position: fixed;
+    bottom: 20px;
+    left: 0;
+    width: 100%;
+    padding: 0 15px;
+    max-width: 500px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.btn-emergencia {
+    width: 100%;
+    background-color: #ef4444; /* Rojo de atención, pero limpio */
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 16px;
+    font-weight: bold;
+    font-size: 1rem;
+    box-shadow: 0 10px 15px -3px rgba(239, 68, 68, 0.4);
+    cursor: pointer;
+}
+
+.btn-emergencia:active {
+    background-color: #dc2626;
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RefugioEmocional - Tu Espacio Seguro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="app-header">
+        <h1>RefugioEmocional</h1>
+        <span class="badge-seguro">Espacio Seguro Activo</span>
+    </header>
+
+    <main class="app-container">
+        
+        <!-- SECCIÓN 1: DIARIO EMOCIONAL -->
+        <section id="diario" class="app-card">
+            <h2>¿Cómo te sientes hoy?</h2>
+            <div class="emojis-container">
+                <button class="btn-emoji" onclick="seleccionarEmocion('abrumado')">😫<br>Abrumado</button>
+                <button class="btn-emoji" onclick="seleccionarEmocion('triste')">😢<br>Triste</button>
+                <button class="btn-emoji" onclick="seleccionarEmocion('neutral')">😐<br>Normal</button>
+                <button class="btn-emoji" onclick="seleccionarEmocion('feliz')">🙂<br>Bien</button>
+            </div>
+            <button class="btn-principal" onclick="guardarEmocion()">Guardar en mi Diario</button>
+        </section>
+
+        <!-- SECCIÓN 2: EL REFUGIO (COMUNIDAD ANÓNIMA) -->
+        <section id="refugio" class="app-card">
+            <h2>El Refugio Anónimo</h2>
+            <p class="subtitulo">No estás solo. Mira cómo se sienten otros chamos hoy:</p>
+            
+            <div class="muro-comunidad">
+                <div class="post-anonimo">
+                    <span class="usuario-anonimo">🦊 AstronautaTriste:</span>
+                    <p class="texto-post">Siento que la universidad me está superando y no sé cómo decírselo a mis papás sin decepcionarlos...</p>
+                    <div class="acciones-post">
+                        <button class="btn-reaccion" onclick="reaccionar(this)">❤️ Te entiendo</button>
+                        <button class="btn-reaccion" onclick="reaccionar(this)">🤗 Te acompaño</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: CONSEJOS Y TEMAS DE CONVERSACIÓN -->
+        <section id="consejos" class="app-card">
+            <h2>Guía de Apoyo e Ideas para Hablar</h2>
+            <p class="subtitulo">¿No sabes cómo empezar a hablar con alguien? Prueba usando estas guías:</p>
+            
+            <div class="tarjeta-guia">
+                <h3>💬 Para romper el hielo con un amigo</h3>
+                <blockquote class="frase-guia">"Oye, he tenido unos días súper pesados y me he sentido muy bajoneado. ¿Podemos hablar un rato de cualquier tontería para despejar la mente?"</blockquote>
+                <button class="btn-copiar" onclick="copiarFrase(this)">Copiar frase</button>
+            </div>
+
+            <div class="tarjeta-guia">
+                <h3>🏠 Para hablar con un familiar</h3>
+                <blockquote class="frase-guia">"Siento que las cosas me están superando últimamente y no me siento bien conmigo mismo. ¿Me puedes escuchar un momento?"</blockquote>
+                <button class="btn-copiar" onclick="copiarFrase(this)">Copiar frase</button>
+            </div>
+        </section>
+
+        <!-- BOTÓN DE AUXILIO INMEDIATO -->
+        <div class="zona-emergencia">
+            <button class="btn-emergencia" onclick="mostrarEmergencia()">🚨 Necesito ayuda urgente</button>
+        </div>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
